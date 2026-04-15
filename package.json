@@ -1,0 +1,17 @@
+{
+  "name": "blockchain-simulator",
+  "version": "1.0.0",
+  "description": "Oddiy blockchain simulyatsiyasi",
+  "main": "blockchain.js",
+  "type": "module",
+  "scripts": {
+    "start": "node blockchain.js"
+  },
+  "keywords": [
+    "blockchain",
+    "simulator",
+    "crypto"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
